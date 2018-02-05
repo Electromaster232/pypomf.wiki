@@ -1,6 +1,8 @@
 # Main Setup
 This might take a while, but should be straightforward and simple.
 
+Make sure you followed the requirements install page first!
+
 ### Step 1:
 Clone the Git repository `git clone https://github.com/Electromaster232/PyPomf.git`
 
