@@ -46,8 +46,4 @@ From the root of the PyPomf folder, once again in cmd if your on Windows, type `
 Adding the Owner key to the config file.
 Once again open the config.py file, and paste your key in the OWNERKEY space.
 
-### Step 6:
-Step 6 is actually putting the system into production, to do that I will link you to Flask's documentation.
-[Flask Deployment Docs](http://flask.pocoo.org/docs/0.12/deploying/#deployment)
-
-Because this is getting very long, I will continue in the setup-continued page.
+That's it! Now read onto how to deploy this in your NGINX server (sorry Apache fans, I don't use Apache so I'll need to find the easiest way to get this working for you guys)
